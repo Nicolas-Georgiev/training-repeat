@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Training Repeat</string>
+    <string name="entrenamientos_titulo">Entrenamientos Disponibles</string>
+    <string name="detalle_entrenamiento">Detalle del Entrenamiento</string>
+    <string name="tipo_label">Tipo:</string>
+    <string name="tipo_formato">Tipo: %1$s</string>
+    <string name="descripcion_cardio">Entrenamiento cardiovascular intenso diseñado para mejorar tu resistencia y quemar calorías de manera efectiva.</string>
+    <string name="descripcion_fuerza">Entrenamiento de fuerza máxima para desarrollar músculo y potencia con ejercicios de alta intensidad.</string>
+    <string name="descripcion_yoga">Sesión de yoga especializada para mejorar flexibilidad, equilibrio y conexión mente-cuerpo.</string>
+    <string name="descripcion_funcional">Entrenamiento funcional que combina fuerza y resistencia para mejorar tu rendimiento deportivo.</string>
+    <string name="descripcion_default">Entrenamiento personalizado para alcanzar tus objetivos fitness.</string>
+    <string name="add_entrenamiento">Agregar Entrenamiento</string>
+    <string name="nuevo_entrenamiento">Nuevo Entrenamiento</string>
+    <string name="nombre_entrenamiento_hint">Nombre del entrenamiento</string>
+    <string name="tipo_entrenamiento_hint">Tipo de entrenamiento</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="guardar">Guardar</string>
+    <string name="error_nombre_vacio">El nombre no puede estar vacío</string>
+    <string name="error_tipo_vacio">Debe seleccionar un tipo</string>
+    <string name="entrenamiento_guardado">Entrenamiento guardado exitosamente</string>
+
+    <!-- Tipos de entrenamiento -->
+    <string-array name="tipos_entrenamiento">
+        <item>Cardio</item>
+        <item>Fuerza</item>
+        <item>Yoga</item>
+        <item>Funcional</item>
+        <item>Crossfit</item>
+        <item>Pilates</item>
+        <item>Natación</item>
+        <item>Ciclismo</item>
+    </string-array>
+</resources>

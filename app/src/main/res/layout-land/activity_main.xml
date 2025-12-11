@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="16dp">
+
+    <!-- Contenedor del fragment de lista -->
+    <FrameLayout
+        android:id="@+id/fragment_lista_container"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingEnd="8dp" />
+
+    <!-- Separador vertical -->
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="?android:attr/textColorSecondary"
+        android:alpha="0.3"
+        android:layout_marginHorizontal="8dp" />
+
+    <!-- Contenedor del fragment de detalle -->
+    <FrameLayout
+        android:id="@+id/fragment_detalle_container"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingStart="8dp" />
+
+</LinearLayout>
